@@ -22,7 +22,7 @@ const LINKS = {
   'r-chats': [W, ['Maya-র চ্যাট', 'r-chat-maya', 8, 158, 222, 194], ...but('Chats')],
   'r-chat-maya': [W, ['+', 'r-tools', 8, 462, 34, 490], ['⋯ রিপোর্ট বা block', 'd-report', 197, 35, 223, 61], back('r-chats')],
   'd-report': [['Block Maya', 'r-chats', 7, 285, 143, 303], ['বন্ধ', 'r-chat-maya', 130, 106, 146, 123]],
-  'r-settings': [W, ['Help and refunds', 'd-help', 10, 332, 112, 377], ['Community rules', 'd-rules', 117, 332, 220, 377], ['Log out', 'd-welcome', 11, 457, 113, 487], back('r-me')],
+  'r-settings': [W, ['Help and refunds', 'd-help', 10, 332, 112, 392], ['Community rules', 'd-rules', 117, 332, 220, 392], ['Log out', 'd-welcome', 11, 457, 113, 487], back('r-me')],
   'r-tools': [W, ['Video', 'r-video-sheet', 121, 340, 165, 394], ['Gift', 'r-gift', 15, 402, 52, 456], ['Video call', 'd-call-confirm', 66, 402, 111, 456], ['Voice call', 'd-call-confirm', 121, 402, 165, 456], ['✕', 'r-chat-joon', 8, 294, 35, 323], ['ছবি পাঠালে', 'r-chat-joon']],
   'r-video-sheet': [W, ['Record a video', 'r-up3', 11, 416, 219, 447], ['Choose a video', 'r-up3', 11, 456, 219, 487]],
   'r-up3': [W, ...chat],
@@ -67,6 +67,6 @@ const LINKS = {
   'd-reseller-chat': [['I’ve sent the money', 'd-pay-success', 8, 236, 97, 253], back150('d-resellers')],
   'd-reseller-apply': [['Send application', 'd-reseller-home', 7, 298, 143, 316], back150('r-me')],
   'd-reseller-home': [['Buy stock', 'd-reseller-stock', 6, 89, 73, 108], ['Confirm', 'd-reseller-send', 96, 178, 139, 198], ['User mode', 'r-home', 116, 301, 146, 326]],
-  'd-reseller-send': [['Yes, send 33,000 coins', 'd-reseller-home', 7, 262, 143, 281], back150('d-reseller-home')],
+  'd-reseller-send': [['Yes, send 33,000 coins', 'd-reseller-home', 7, 272, 143, 291], back150('d-reseller-home')],
   'd-reseller-stock': [['কেনা হলে', 'd-reseller-home'], back150('d-reseller-home')],
 };
