@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>adda: সব পর্দা</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Hind+Siliguri:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="logo">adda</p>
+  <h1>app-এর সব পর্দা, ধাপে ধাপে</h1>
+  <p class="lead">ছবিতে চাপলে বড় হবে। তীর চিহ্ন দিয়ে পরেরটায় যাওয়া যায়।</p>
+  <ul class="key">
+    <li><b class="live">সার্ভারে চলছে</b> ছবি আসল সার্ভার থেকে তোলা</li>
+    <li><b class="works">চলছে, ছবি নমুনা</b> কাজটা চলে, ছবি ডেমো থেকে</li>
+    <li><b class="design">শুধু নকশা</b> এখনো বানানো হয়নি</li>
+  </ul>
+</header>
+<nav id="nav" aria-label="ধাপ"></nav>
+<main id="main"><noscript>এই পাতা দেখতে JavaScript লাগে।</noscript></main>
+<dialog id="big" aria-label="বড় ছবি">
+  <button class="shut" aria-label="বন্ধ করুন">✕</button>
+  <button class="prev" aria-label="আগেরটা">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="next" aria-label="পরেরটা">›</button>
+</dialog>
+<script src="screens.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
