@@ -45,7 +45,7 @@ const STEPS = [
   ] },
   { id: 'earn', name: 'গিফট আর host-এর আয়', text: 'user গিফট দেয়, host পায় ৭০%, তারপর bKash বা Nagad-এ তুলতে চায়।', screens: [
     ['r-gift', 'গিফট বাছা', '২৪টা গিফট, প্রতিটার আলাদা দাম, x1, x5 বা x10।', 'live'],
-    ['r-chat-joon', 'গিফট পাঠানো', 'চ্যাটে গিফট মেসেজ হয়ে আসে।', 'live'],
+    ['r-chat-joon', 'host-এর সাথে চ্যাট', 'গিফট আর ছবি মেসেজ হয়ে আসে।', 'live'],
     ['r-wallet-spent', 'user-এর হিসাব', 'কোন গিফট বা ছবিতে কত গেল।', 'live'],
     ['r-host-chat', 'host যা দেখে', 'প্রতিটা গিফট আর ছবির নিচে নিজের আয়।', 'live'],
     ['r-host-me', 'host-এর Me', 'Earnings নামে নতুন সারি।', 'live'],
@@ -64,6 +64,7 @@ const STEPS = [
     ['d-host-home', 'host-এর home', 'আজকের আয় আর কে কথা বলতে চায়।', 'design'],
     ['d-host-rate', 'নিজের দাম', 'host নিজে মিনিটের দাম ঠিক করে।', 'design'],
     ['d-host-incoming', 'host-এর কাছে কল', 'এই কলে কত আয় হবে দেখায়।', 'design'],
+    ['d-host-call', 'host কলে', 'কথা চলার সময়ই আয় বাড়তে দেখা যায়।', 'design'],
     ['d-live', 'লাইভ', 'এখন কে কে লাইভে আছে।', 'design'],
     ['d-live-room', 'লাইভ দেখা', 'কথা লেখা, গিফট দেওয়া।', 'design'],
     ['d-live-ticket', 'টিকিটের লাইভ', 'coin দিয়ে ঢুকতে হয়।', 'design'],
