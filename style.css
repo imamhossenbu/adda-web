@@ -42,6 +42,9 @@ figure { max-width: 100vw; }
 .undo { font: inherit; font-weight: 600; color: var(--navy); background: #fff; border: 0; border-radius: 16px 16px 16px 5px; padding: 6px 14px; cursor: pointer; }
 .undo:disabled { opacity: .35; cursor: default; }
 .go { font: inherit; font-weight: 700; font-size: 19px; color: #fff; background: var(--blue); border: 0; border-radius: 22px 22px 22px 6px; padding: 12px 26px; margin-top: 18px; cursor: pointer; }
+a.go { display: inline-block; text-decoration: none; }
+a.panel { background: var(--navy); margin-left: 8px; }
+@media (max-width: 480px) { a.panel { margin-left: 0; } }
 .then { font-size: 15px; line-height: 1.4; font-weight: 600; color: var(--blue); margin-top: 2px; }
 figcaption { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; width: 330px; max-height: calc(100dvh - 48px); overflow-y: auto; padding: 4px; }
 figcaption strong { font-size: 28px; line-height: 1.25; }
