@@ -53,24 +53,26 @@ dialog img{display:block;margin:0 auto;max-width:none}
 <dialog id="big" aria-label="বড় ছবি"><button id="shut">বন্ধ করুন</button><img id="bigpic" alt=""></dialog>
 <script>{
 // [id, name, what it is for, group, views: [label, file, width, height]]
-const C='কম্পিউটারে',P='ফোনে';
 const pages=[
-['login','Login','মালিক আর team-এর প্রত্যেকে নিজের email আর password দিয়ে ঢোকে।','',[[C,'login',1125]]],
-['dashboard','Dashboard','কী কী কাজ জমে আছে, আর আজকের টাকা, নতুন মানুষ ও কল।','',[[C,'dashboard',1985],['খোঁজা','finder',1125],['Account','account',1125],[P,'m-dashboard',4676],['ফোনের menu','m-menu',1688]]],
-['notifications','Notifications','খবর নিজে থেকেই আসে। কে কোন খবর পাবে, নিজেই বেছে নেয়।','',[['All','notifications',1349],['কোন খবর পাব','notifications-choose',1510],[P,'m-notifications',2220]]],
-['users','Users','যাদের account আছে সবাই: coin, কল, টাকা আর তাদের নামে রিপোর্ট।','People',[['একজনের তথ্য','user-open',1474],['তালিকা','users',1474],[P,'m-users',2294]]],
-['hosts','Hosts','selfie আর প্রোফাইল ছবি মিলিয়ে দেখে approve বা reject করা।','People',[['অপেক্ষায়','hosts-waiting',2249],['অনুমোদিত','hosts',2750],['আয় ঠিক করা','host-earnings',1125],['দেশ বদলানো','host-country',1125],[P,'m-hosts',4758]]],
-['resellers','Resellers','যারা একসাথে অনেক coin কিনে অন্যদের কাছে বেচে।','People',[['অপেক্ষায়','resellers-waiting',1125],['অনুমোদিত','resellers',1125]]],
-['sales','Coin sales','সব বিক্রি: app-এ, reseller-এর মাধ্যমে আর reseller-এর কাছে।','Money',[[C,'sales',1125]]],
-['withdrawals','Withdrawals','যে host আয়ের টাকা চেয়েছে, আর টাকাটা কোথা থেকে এসেছে।','Money',[['অপেক্ষায়','withdrawals',1190],['আগের','withdrawals-past',1125],[P,'m-withdrawals',2204]]],
-['stock','Stock payments','reseller বলছে টাকা দিয়েছে। transaction ID মিলিয়ে নিশ্চিত করা।','Money',[[C,'stock',1125]]],
-['problems','Problem orders','ক্রেতা আর reseller-এর ঝামেলার অর্ডার, পুরো chat সহ।','Money',[[C,'problems',2366]]],
-['reports','Reports','কার নামে রিপোর্ট, কেন, আর তখনকার মেসেজ।','Safety',[[C,'reports',2588]]],
-['photos','Photo check','যে ছবি নিয়ে নিজে থেকে হওয়া পরীক্ষা নিশ্চিত হতে পারেনি।','Safety',[[C,'photos',1125]]],
-['messages','Messages','user, host আর reseller-দের chat, সমস্যা হলে দেখার জন্য।','Safety',[['With hosts','messages-hosts',1229],['With resellers','messages-resellers',1229],[P,'m-messages',1868]]],
-['panel-settings','Settings','দাম, gift, ডলারের রেট আর টাকা নেওয়ার নম্বর। প্রতিটা ভাগ আলাদা save হয়।','Panel',[['Coin packs','settings-packs',1125],['Prices in the app','settings-prices',1233],['Gifts','settings-gifts',1125],['Your own numbers','settings-numbers',1125],['Hosts','settings-hosts',1125],[P,'m-settings',2456]]],
-['team','Team','অন্যকে panel-এ ঢুকতে দেওয়া, কে কোন অংশ দেখবে টিক দিয়ে ঠিক করা।','Panel',[['Team','team',1125],['লোক যোগ করা','team-add',1125]]],
-['history','History','panel-এ কে কখন কী করেছে। এটা বদলানো যায় না।','Panel',[[C,'history',1523]]]];
+["login","Login","মালিক আর team-এর প্রত্যেকে নিজের email আর password দিয়ে ঢোকে।","",[["কম্পিউটারে","login",1125]]],
+["dashboard","Dashboard","কী কী কাজ জমে আছে, আর আজকের টাকা, নতুন মানুষ ও কল।","",[["কম্পিউটারে","dashboard",2215],["খোঁজা","finder",1125],["Account","account",1125],["ফোনে","m-dashboard",5398],["ফোনের menu","m-menu",5398]]],
+["notifications","Notifications","খবর নিজে থেকেই আসে। কে কোন খবর পাবে, নিজেই বেছে নেয়।","",[["All","notifications",1349],["কোন খবর পাব","notifications-choose",1680],["ফোনে","m-notifications",2220]]],
+["users","Users","যাদের account আছে সবাই। এখান থেকেই হাতে coin বা SVIP দেওয়া যায়, কারণসহ।","People",[["একজনের তথ্য","user-open",1474],["Coin দেওয়া","user-coins",1125],["SVIP দেওয়া","user-svip",1125],["তালিকা","users",1474],["ফোনে","m-user",2324],["ফোনে coin দেওয়া","m-coins",1688],["ফোনে তালিকা","m-users",2294]]],
+["hosts","Hosts","selfie আর প্রোফাইল ছবি মিলিয়ে দেখে approve বা reject করা।","People",[["অপেক্ষায়","hosts-waiting",2075],["অনুমোদিত","hosts",2864],["আয় ঠিক করা","host-earnings",1125],["দেশ বদলানো","host-country",1125],["ফোনে","m-hosts",4298]]],
+["resellers","Resellers","যারা একসাথে অনেক coin কিনে অন্যদের কাছে বেচে।","People",[["অপেক্ষায়","resellers-waiting",1451],["অনুমোদিত","resellers",1451]]],
+["sales","Coin sales","সব বিক্রি: app-এ, reseller-এর মাধ্যমে আর reseller-এর কাছে।","Money",[["কম্পিউটারে","sales",1640]]],
+["withdrawals","Withdrawals","যে host আয়ের টাকা চেয়েছে, আর টাকাটা কোথা থেকে এসেছে।","Money",[["অপেক্ষায়","withdrawals",2621],["আগের","withdrawals-past",1125],["ফোনে","m-withdrawals",5396]]],
+["stock","Stock payments","reseller বলছে টাকা দিয়েছে। transaction ID মিলিয়ে নিশ্চিত করা।","Money",[["কম্পিউটারে","stock",1125]]],
+["problems","Problem orders","ক্রেতা আর reseller-এর ঝামেলার অর্ডার, পুরো chat সহ।","Money",[["কম্পিউটারে","problems",2065]]],
+["reports","Reports","কার নামে রিপোর্ট, কেন, আর তখনকার মেসেজ।","Safety",[["কম্পিউটারে","reports",2894]]],
+["parties","Parties","কোন party চলছে, কে আছে আর কী লেখা হচ্ছে। দরকারে বন্ধ করা যায়।","Safety",[["এখন চলছে","parties",1125],["শেষ","parties-over",1125]]],
+["live","Live","কে live-এ আছে। server প্রতি ২০ সেকেন্ডে একটা ছবি পরীক্ষা করে। নমুনা host-এর ক্যামেরা নেই, তাই চলতি live-এ ছবি আসেনি।","Safety",[["এখন চলছে","live",1125],["দেখা দরকার","live-look",1278],["শেষ","live-over",1653],["ফোনে","m-live",2856]]],
+["photos","Photo check","যে ছবি নিয়ে নিজে থেকে হওয়া পরীক্ষা নিশ্চিত হতে পারেনি।","Safety",[["কম্পিউটারে","photos",1125]]],
+["messages","Messages","user, host আর reseller-দের chat, সমস্যা হলে দেখার জন্য।","Safety",[["With hosts","messages-hosts",1125],["With resellers","messages-resellers",1125],["ফোনে","m-messages",1868]]],
+["notices","Notices","app-এর সবাইকে, বা শুধু host বা reseller-দের খবর পাঠানো। দিনে সর্বোচ্চ তিনটা।","Panel",[["কম্পিউটারে","notices",1564],["ফোনে","m-notices",3030]]],
+["panel-settings","Settings","দাম, gift, SVIP, ফ্রি coin, host-এর ভাগ আর টাকা নেওয়ার নম্বর। প্রতিটা ভাগ আলাদা save হয়।","Panel",[["Coin packs","settings-packs",1125],["Prices in the app","settings-prices",1233],["Gifts","settings-gifts",1246],["SVIP","settings-svip",1125],["Your own numbers","settings-numbers",1125],["Rewards","settings-rewards",1288],["Bonuses and share","settings-bonuses",1240],["Hosts","settings-hosts",1125],["ফোনে","m-settings",2710]]],
+["team","Team","অন্যকে panel-এ ঢুকতে দেওয়া, কে কোন অংশ দেখবে টিক দিয়ে ঠিক করা।","Panel",[["Team","team",1125],["লোক যোগ করা","team-add",1125]]],
+["history","History","panel-এ কে কখন কী করেছে। এটা বদলানো যায় না।","Panel",[["কম্পিউটারে","history",1499]]]];
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let n=0,v=0,group='';
 for(const [i,p] of pages.entries()){if(p[3]!==group){group=p[3];const t=document.createElement('p');t.textContent=group;$('menu').append(t)}const b=document.createElement('button');b.textContent=p[1];b.onclick=()=>go(i);$('menu').append(b);p.b=b}

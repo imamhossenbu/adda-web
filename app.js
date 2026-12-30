@@ -69,7 +69,7 @@ function draw() {
   for (const l of links(s.file)) new Image().src = `screens/${l.to}.jpg`;
 }
 function show(file) { way = [file]; draw(); if (!big.open) big.showModal(); }
-document.getElementById('go').onclick = () => show('d-welcome');
+document.getElementById('go').onclick = () => show('welcome');
 big.querySelector('.shut').onclick = () => big.close();
 big.addEventListener('close', () => history.replaceState(null, '', location.pathname));
 if (by[location.hash.slice(2)]) show(location.hash.slice(2));
