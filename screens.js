@@ -70,6 +70,10 @@ const STEPS = [
     ["wallet2", "Coin-এর হিসাব", "team হাতে coin বা SVIP দিলে কারণসহ এখানে লেখা থাকে।", "live"],
     ["buy", "Coin কেনা", "১৫টা প্যাক, ৳৫০ থেকে। bKash, Nagad বা reseller।", "live"],
     ["buy2", "বড় প্যাক", "৳৭০,০০০ পর্যন্ত, বড় প্যাকে বেশি বাঁচে।", "live"],
+    ["paycheck", "bKash-এ টাকা দেওয়া", "কত টাকা আর কত coin, তারপর bKash খোলে।", "live"],
+    ["bkash", "bKash-এর নিজের পাতা", "app-এর ভেতরেই খোলে। এটা bKash-এর পরীক্ষার পাতা।", "live"],
+    ["bkashpin", "PIN", "PIN শুধু bKash-এর পাতায় দেওয়া হয়, adda দেখে না।", "live"],
+    ["paid", "Coin এসে গেছে", "bKash নিশ্চিত করলেই coin wallet-এ আসে।", "live"],
     ["free", "ফ্রি coin", "প্রতিদিন এলে আর ছোট কাজ করলে।", "live"],
   ] },
   { id: "svip", name: "Level আর SVIP", text: "coin খরচ করলে level বাড়ে। SVIP ৩০ দিনের, নিজে থেকে আবার কাটে না।", screens: [
