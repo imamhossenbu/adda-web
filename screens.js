@@ -68,7 +68,8 @@ const STEPS = [
     ["me", "Me", "নিজের সবকিছু এক জায়গায়।", "live"],
     ["wallet", "Wallet", "কত মিনিট কথা বলা যাবে আর coin কোথায় গেল।", "live"],
     ["wallet2", "Coin-এর হিসাব", "team হাতে coin বা SVIP দিলে কারণসহ এখানে লেখা থাকে।", "live"],
-    ["buy", "Coin কেনা", "bKash, Nagad বা reseller।", "live"],
+    ["buy", "Coin কেনা", "১৫টা প্যাক, ৳৫০ থেকে। bKash, Nagad বা reseller।", "live"],
+    ["buy2", "বড় প্যাক", "৳৭০,০০০ পর্যন্ত, বড় প্যাকে বেশি বাঁচে।", "live"],
     ["free", "ফ্রি coin", "প্রতিদিন এলে আর ছোট কাজ করলে।", "live"],
   ] },
   { id: "svip", name: "Level আর SVIP", text: "coin খরচ করলে level বাড়ে। SVIP ৩০ দিনের, নিজে থেকে আবার কাটে না।", screens: [
