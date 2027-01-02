@@ -2,7 +2,7 @@
 // picture, measured on a picture 230 wide. Without a box it happens by itself or lies further down.
 const W = 230;
 const LINKS = {
-  "welcome": [W, ["Start now", "birthday", 13.4, 431.7, 216.6, 461.9]],
+  "welcome": [W, ["Start now", "birthday", 13.4, 409.4, 216.6, 439.5], ["Host or agent on a new phone?", "comeback", 13.4, 441.8, 216.6, 466.4]],
   "birthday": [W, ["Choose your birthday", "role", 11.2, 456.3, 218.8, 486.5], ["ফিরে যান", "welcome", 11.2, 35.7, 35.8, 60.3]],
   "role": [W, ["I want to talk", "profile", 11.2, 97.7, 218.8, 271.4], ["I want to earn", "profile", 11.2, 280.4, 218.8, 454.1], ["ফিরে যান", "birthday", 11.2, 35.7, 35.8, 60.3]],
   "profile": [W, ["Next", "topics", 10.9, 456.4, 218.5, 486.6], ["ফিরে যান", "role", 11.2, 35.7, 35.8, 60.3]],
@@ -53,7 +53,7 @@ const LINKS = {
   "d-voice-call": [W, ["End", "d-call-end", 167.0, 435.6, 200.5, 469.2], ["coin শেষের পথে গেলে", "d-low-balance"]],
   "d-low-balance": [W, ["Add 6,000 coins", "d-in-call", 11.2, 418.3, 218.8, 448.5], ["More packs", "buy", 11.2, 456.3, 112.2, 486.5], ["Let it end", "d-call-end", 117.8, 456.3, 218.8, 486.5]],
   "d-call-end": [W, ["Done", "hot", 117.8, 456.3, 218.8, 486.5], ["Report", "report", 11.2, 456.3, 112.2, 486.5]],
-  "me": [W, ["Wallet", "wallet", 11.2, 206.7, 218.8, 236.9], ["Free coins", "free", 11.2, 236.9, 218.8, 267.1], ["My level", "level", 11.2, 347.6, 218.8, 377.8], ["SVIP", "svip", 11.2, 377.8, 218.8, 408.0], ["My bag", "bag", 11.2, 408.0, 218.8, 438.2], ["নিচে: News", "news"], ["নিচে: Earn as a host", "hostapply"], ["নিচে: Reseller হওয়া", "sellerapply"], ["নিচে: Safety and settings", "settings"], ["Home", "hot", 4.5, 462.5, 48.7, 493.2], ["Follow", "follow", 48.7, 462.5, 92.9, 493.2], ["Match", "match", 92.9, 462.5, 137.1, 493.2], ["Chats", "chats", 137.1, 462.5, 181.3, 493.2]],
+  "me": [W, ["Wallet", "wallet", 11.2, 206.7, 218.8, 236.9], ["Free coins", "free", 11.2, 236.9, 218.8, 267.1], ["My level", "level", 11.2, 347.6, 218.8, 377.8], ["SVIP", "svip", 11.2, 377.8, 218.8, 408.0], ["My bag", "bag", 11.2, 408.0, 218.8, 438.2], ["নিচে: News", "news"], ["agent হলে My agency", "agency"], ["নিচে: I have a code", "code"], ["নিচে: Reseller হওয়া", "sellerapply"], ["নিচে: Safety and settings", "settings"], ["Home", "hot", 4.5, 462.5, 48.7, 493.2], ["Follow", "follow", 48.7, 462.5, 92.9, 493.2], ["Match", "match", 92.9, 462.5, 137.1, 493.2], ["Chats", "chats", 137.1, 462.5, 181.3, 493.2]],
   "wallet": [W, ["Add coins", "buy", 22.4, 173.7, 207.6, 203.9], ["Free coins", "free", 11.2, 224.1, 218.8, 254.2], ["নিচে নামলে", "wallet2"], ["Home", "hot", 4.5, 462.5, 48.7, 493.2], ["Follow", "follow", 48.7, 462.5, 92.9, 493.2], ["Match", "match", 92.9, 462.5, 137.1, 493.2], ["Chats", "chats", 137.1, 462.5, 181.3, 493.2], ["Me", "me", 181.3, 462.5, 225.5, 493.2], ["ফিরে যান", "me", 11.2, 35.7, 35.8, 60.3]],
   "wallet2": [W, ["Free coins", "free", 11.2, 28.4, 218.8, 58.6], ["Home", "hot", 4.5, 462.5, 48.7, 493.2], ["Follow", "follow", 48.7, 462.5, 92.9, 493.2], ["Match", "match", 92.9, 462.5, 137.1, 493.2], ["Chats", "chats", 137.1, 462.5, 181.3, 493.2], ["Me", "me", 181.3, 462.5, 225.5, 493.2]],
   "buy": [W, ["Pay ৳500 with bKash", "paycheck", 11.3, 458.5, 218.9, 488.8], ["✕", "wallet", 11.2, 35.7, 35.8, 60.3], ["Reseller", "sellers", 152.6, 93.8, 218.8, 138.5], ["নিচে নামলে", "buy2"]],
@@ -71,7 +71,7 @@ const LINKS = {
   "sellerapply": [W, ["অনুমোদন হলে", "desk"], ["ফিরে যান", "me", 11.2, 35.7, 35.8, 60.3]],
   "desk": [W, ["Amina-র অর্ডার", "deskorder", 11.2, 310.1, 218.8, 362.7]],
   "deskorder": [W, ["The money is here", "desk", 17.1, 403.5, 157.8, 430.3], ["ফিরে যান", "desk", 7.8, 35.1, 32.4, 59.7]],
-  "hostapply": [W, ["অনুমোদন হলে", "hostapp"], ["ফিরে যান", "me", 11.2, 35.7, 35.8, 60.3]],
+  "hostapply": [W, ["Your number", "phone", 11.2, 355.4, 218.8, 386.7], ["অনুমোদন হলে", "hostapp"], ["ফিরে যান", "code", 11.2, 35.7, 35.8, 60.3]],
   "hostapp": [W, ["Go live", "golive", 11.2, 98.8, 218.8, 129.0], ["ফিরে যান", "hostme", 11.2, 35.7, 35.8, 60.3]],
   "hostme": [W, ["Followers", "followers", 115.0, 98.3, 218.8, 138.5], ["নিচে: Earnings", "earnings"], ["নিচে: My host page", "hostapp"], ["Home", "hot", 4.5, 462.5, 48.7, 493.2], ["Follow", "follow", 48.7, 462.5, 92.9, 493.2], ["Match", "match", 92.9, 462.5, 137.1, 493.2], ["Chats", "chats", 137.1, 462.5, 181.3, 493.2]],
   "followers": [W, ["ফিরে যান", "hostme", 11.2, 35.7, 35.8, 60.3]],
@@ -81,4 +81,8 @@ const LINKS = {
   "help": [W, ["ফিরে যান", "settings", 11.2, 35.7, 35.8, 60.3]],
   "rules": [W, ["Privacy", "privacy", 101.0, 68.1, 147.8, 90.5], ["ফিরে যান", "settings", 11.2, 35.7, 35.8, 60.3]],
   "privacy": [W, ["Rules", "rules", 11.2, 68.1, 50.3, 90.5], ["ফিরে যান", "settings", 11.2, 35.7, 35.8, 60.3]],
+  "comeback": [W, ["code মিললে", "hostme"], ["ফিরে যান", "welcome", 11.2, 35.7, 35.8, 60.3]],
+  "code": [W, ["Use this code", "hostapply", 11.2, 456.3, 218.8, 486.5], ["team-এর code হলে", "agency"], ["ফিরে যান", "me", 11.2, 35.7, 35.8, 60.3]],
+  "phone": [W, ["code মিললে", "hostapply"], ["ফিরে যান", "hostapply", 11.2, 35.7, 35.8, 60.3]],
+  "agency": [W, ["ফিরে যান", "me", 11.2, 35.7, 35.8, 60.3]],
 };

@@ -11,7 +11,7 @@ const STEPS = [
     ["bonus", "ফ্রি coin", "নতুন মানুষ ফ্রি coin পায়। কত, সেটা admin panel থেকে ঠিক হয়।", "live"],
   ] },
   { id: "people", name: "মানুষ", text: "কে online, কে live-এ, কে কাছে আছে, আর কাকে follow করেন।", screens: [
-    ["home", "Home আর খবর", "Adda team-এর খবর উপরে একবার আসে, বন্ধ করলে আর আসে না।", "live"],
+    ["home", "Home আর খবর", "Heartmet team-এর খবর উপরে একবার আসে, বন্ধ করলে আর আসে না।", "live"],
     ["hot", "Hot", "online থাকা মানুষ আগে। কে live-এ বা party-তে, ছবিতেই লেখা।", "live"],
     ["nearby", "Nearby চালু করা", "নিজে চালু না করলে কেউ দেখে না।", "live"],
     ["nearby2", "Nearby", "কে মোটামুটি কত দূরে। ঠিক জায়গা কেউ দেখে না।", "live"],
@@ -72,7 +72,7 @@ const STEPS = [
     ["buy2", "বড় প্যাক", "৳৭০,০০০ পর্যন্ত, বড় প্যাকে বেশি বাঁচে।", "live"],
     ["paycheck", "bKash-এ টাকা দেওয়া", "কত টাকা আর কত coin, তারপর bKash খোলে।", "live"],
     ["bkash", "bKash-এর নিজের পাতা", "app-এর ভেতরেই খোলে। এটা bKash-এর পরীক্ষার পাতা।", "live"],
-    ["bkashpin", "PIN", "PIN শুধু bKash-এর পাতায় দেওয়া হয়, adda দেখে না।", "live"],
+    ["bkashpin", "PIN", "PIN শুধু bKash-এর পাতায় দেওয়া হয়, Heartmet দেখে না।", "live"],
     ["paid", "Coin এসে গেছে", "bKash নিশ্চিত করলেই coin wallet-এ আসে।", "live"],
     ["free", "ফ্রি coin", "প্রতিদিন এলে আর ছোট কাজ করলে।", "live"],
   ] },
@@ -89,12 +89,18 @@ const STEPS = [
     ["deskorder", "টাকা মেলানো", "নিজের bKash বা Nagad app দেখে নিশ্চিত করা।", "live"],
   ] },
   { id: "host", name: "Host-এর আয়", text: "কল, গিফট আর মেসেজ থেকে আয়, তারপর bKash বা Nagad-এ তোলা। টাকার অঙ্ক নমুনা।", screens: [
-    ["hostapply", "Host-এর আবেদন", "selfie, দেশ, ভাষা আর বিষয়। team দেখে অনুমোদন দেয়।", "live"],
+    ["code", "I have a code", "host হতে agent-এর code লাগে। team-এর code দিলে agent হওয়া যায়।", "live"],
+    ["hostapply", "Host-এর আবেদন", "selfie, দেশ, নম্বর, ভাষা আর বিষয়। team দেখে অনুমোদন দেয়।", "live"],
+    ["phone", "নম্বর যাচাই", "ফোনে আসা code দিয়ে। ফোন হারালে এই নম্বরেই account ফেরে। SMS পাঠানো এখনো চালু হয়নি।", "live"],
     ["hostapp", "My host page", "নিজের দাম নিজে ঠিক করা, এখান থেকেই live।", "live"],
     ["hostme", "Host-এর Me", "follower আর আয়ের সারি।", "live"],
     ["followers", "Followers", "কারা follow করে, শুধু host দেখে।", "live"],
     ["earnings", "আয়", "কোন খাত থেকে কত। আয় ৭ দিন পর তোলা যায়।", "live"],
     ["withdraw", "টাকা তোলা", "সর্বনিম্ন ৳১,২০০। ফি platform দেয়।", "live"],
+  ] },
+  { id: "agent", name: "Agent", text: "যে host আনে, সে তাদের আয়ের সাথে commission পায়, host-এর ভাগ না কমিয়ে। টাকার অঙ্ক নমুনা।", screens: [
+    ["agency", "My agency", "নিজের host code, কাকে এনেছে আর কত commission।", "live"],
+    ["comeback", "নতুন ফোনে ফেরা", "host বা agent নম্বর দিয়ে নিজের account ফিরে পায়।", "works"],
   ] },
   { id: "rules", name: "সাহায্য আর নিয়ম", text: "নিরাপত্তা, প্রশ্নের উত্তর আর নিয়ম।", screens: [
     ["settings", "নিরাপত্তা", "ভিডিও ঝাপসা রাখা, online লুকানো, মাসের খরচের সীমা।", "live"],

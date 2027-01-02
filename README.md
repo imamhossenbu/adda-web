@@ -1,6 +1,6 @@
 # adda-web
 
-All screens of the adda app, step by step. A plain page: open `index.html`, nothing to build.
+All screens of the Heartmet app, step by step. A plain page: open `index.html`, nothing to build.
 
 - `screens.js`: the steps, the words and the state of each screen (`live`: taken on the real server, `works`: taken from the demo)
 - `links.js`: which button leads to which screen, and where it is on the picture
