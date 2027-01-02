@@ -11,7 +11,7 @@ const STEPS = [
     ["bonus", "ফ্রি coin", "নতুন মানুষ ফ্রি coin পায়। কত, সেটা admin panel থেকে ঠিক হয়।", "live"],
   ] },
   { id: "people", name: "মানুষ", text: "কে online, কে live-এ, কে কাছে আছে, আর কাকে follow করেন।", screens: [
-    ["home", "Home আর খবর", "Heartmet team-এর খবর উপরে একবার আসে, বন্ধ করলে আর আসে না।", "live"],
+    ["home", "Home আর খবর", "Sokhi team-এর খবর উপরে একবার আসে, বন্ধ করলে আর আসে না।", "live"],
     ["hot", "Hot", "online থাকা মানুষ আগে। কে live-এ বা party-তে, ছবিতেই লেখা।", "live"],
     ["nearby", "Nearby চালু করা", "নিজে চালু না করলে কেউ দেখে না।", "live"],
     ["nearby2", "Nearby", "কে মোটামুটি কত দূরে। ঠিক জায়গা কেউ দেখে না।", "live"],
@@ -72,7 +72,7 @@ const STEPS = [
     ["buy2", "বড় প্যাক", "৳৭০,০০০ পর্যন্ত, বড় প্যাকে বেশি বাঁচে।", "live"],
     ["paycheck", "bKash-এ টাকা দেওয়া", "কত টাকা আর কত coin, তারপর bKash খোলে।", "live"],
     ["bkash", "bKash-এর নিজের পাতা", "app-এর ভেতরেই খোলে। এটা bKash-এর পরীক্ষার পাতা।", "live"],
-    ["bkashpin", "PIN", "PIN শুধু bKash-এর পাতায় দেওয়া হয়, Heartmet দেখে না।", "live"],
+    ["bkashpin", "PIN", "PIN শুধু bKash-এর পাতায় দেওয়া হয়, Sokhi দেখে না।", "live"],
     ["paid", "Coin এসে গেছে", "bKash নিশ্চিত করলেই coin wallet-এ আসে।", "live"],
     ["free", "ফ্রি coin", "প্রতিদিন এলে আর ছোট কাজ করলে।", "live"],
   ] },
